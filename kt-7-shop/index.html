@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин товаров</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><nav class="container nav"><a class="logo" href="index.html">Магазин</a><a href="cart.html">Корзина (<span class="cart-count">0</span>)</a></nav></header>
+  <main class="container">
+    <h1>Каталог товаров</h1>
+    <form id="search-form" class="search">
+      <input id="search-input" type="search" placeholder="Поиск товаров" aria-label="Поиск товаров">
+      <button type="submit">Найти</button>
+    </form>
+    <p id="message">Загрузка товаров...</p>
+    <div id="products" class="products"></div>
+  </main>
+  <script src="shop.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
